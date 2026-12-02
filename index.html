@@ -70,7 +70,7 @@ p,li{text-wrap:pretty}
 /* Header */
 header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
-.logo{display:block;color:var(--brand);--lg:var(--brand)}
+.logo{display:block;color:var(--brand);--lg:var(--brand);flex:none}
 .logo svg{height:46px;width:auto;display:block}
 nav.main{display:flex;gap:36px;font-weight:600;font-size:16px;color:var(--muted)}
 nav.main a{padding:8px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
@@ -78,7 +78,7 @@ nav.main a:hover,nav.main a.active{color:var(--ink);border-color:var(--brand)}
 .hcall{min-height:48px;padding:0 20px;font-size:16px}
 .hcall .short{display:none}
 #mobile-menu-btn{display:none;width:48px;height:48px;border:1.5px solid var(--line);background:#fff;border-radius:12px;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}
-.hactions{display:flex;align-items:center;gap:12px}
+.hactions{display:flex;align-items:center;gap:12px;flex:none}
 #mobile-menu{display:none;border-top:1px solid var(--line);background:#fff;padding:12px 24px 24px;max-height:calc(100dvh - 70px);overflow-y:auto;box-shadow:0 18px 36px -12px rgba(15,34,54,.18)}
 #mobile-menu.open{display:block}
 #mobile-menu .mobile-link{display:block;padding:15px 0;font-size:20px;font-weight:700;border-bottom:1px solid var(--line)}
@@ -231,9 +231,11 @@ footer .logo{color:#fff;--lg:var(--sky);display:inline-block;margin-bottom:16px}
  body{font-size:17px}
  .wrap{padding:0 18px}
  .bar{height:70px;gap:10px}
- .logo svg{height:34px}
+ .logo svg{height:34px;width:auto}
+ .btn{min-height:50px;padding:12px 18px;font-size:16px;line-height:1.2;text-align:center}
  .hactions{gap:8px}
- .hcall{min-height:44px;padding:0 14px;font-size:15px;gap:7px}
+ .btn.hcall{min-height:42px;padding:0 13px;font-size:14.5px;gap:6px;white-space:nowrap}
+ .btn.hcall .ic{width:17px;height:17px}
  .hcall .long{display:none}
  .hcall .short{display:inline}
  #mobile-menu-btn{width:44px;height:44px}
@@ -245,7 +247,6 @@ footer .logo{color:#fff;--lg:var(--sky);display:inline-block;margin-bottom:16px}
  .loc::before{width:22px;margin-top:10px}
  .hero h1{font-size:clamp(28px,7.5vw,38px);margin-bottom:16px}
  .hero .lead{font-size:16.5px;line-height:1.6;margin-bottom:24px}
- .btn{min-height:50px;padding:12px 18px;font-size:16px;line-height:1.2;text-align:center}
  .cta .btn{width:100%}
  .orbs{aspect-ratio:auto;max-width:100%;padding-top:44px;overflow:visible}
  .orbs i:nth-child(1){width:64px;height:64px;left:10px;top:10px}
@@ -326,7 +327,7 @@ footer .logo{color:#fff;--lg:var(--sky);display:inline-block;margin-bottom:16px}
 <header>
  <div class="wrap">
   <div class="bar">
-   <a href="#" class="logo" aria-label="TECNONIK Home"><svg role="img" aria-label="Logo TECNONIK"><use href="#logo"/></svg></a>
+   <a href="#" class="logo" aria-label="TECNONIK Home"><svg viewBox="0 0 214 66" role="img" aria-label="Logo TECNONIK"><use href="#logo"/></svg></a>
    <nav class="main" aria-label="Principale">
     <a href="#servizi">Servizi</a>
     <a href="#lavori">Lavori</a>
@@ -552,7 +553,7 @@ footer .logo{color:#fff;--lg:var(--sky);display:inline-block;margin-bottom:16px}
  <div class="wrap">
   <div class="foot">
    <div>
-    <a href="#" class="logo" aria-label="TECNONIK Home"><svg role="img" aria-label="Logo TECNONIK"><use href="#logo"/></svg></a>
+    <a href="#" class="logo" aria-label="TECNONIK Home"><svg viewBox="0 0 214 66" role="img" aria-label="Logo TECNONIK"><use href="#logo"/></svg></a>
     <p>Viale Lombardia, 11D &mdash; 21053 Castellanza (VA)</p>
     <!-- P.IVA: decommenta la riga sotto e inserisci il numero -->
     <!-- <p>P.IVA XXXXXXXXXXX</p> -->
